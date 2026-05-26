@@ -1,0 +1,13 @@
+/**
+ * Styles for the toolbar popup only.
+ *
+ * This file affects popup/popup.html, not arbitrary websites. For page styling
+ * from a content script, use a separate stylesheet and declare it under
+ * content_scripts in manifest.json.
+ */
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 12px;
+  min-width: 200px;
+}
